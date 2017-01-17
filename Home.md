@@ -6,14 +6,14 @@ This is a page loaded as the application loads the main activity.
 
 # Main
 The main activity has two tabs namely; 
-     ## Popular Categories
-     This tab displays the most searched categories, ranked by popularity.
+## Popular Categories
+This tab displays the most searched categories, ranked by popularity.
 
-     ## Most Trending Stories Around the World.
-     This tab displays the highest trending topics around the world.
-     ![Main](https://github.com/Henjerk/Trendz/blob/master/main.png)
+## Most Trending Stories Around the World.
+This tab displays the highest trending topics around the world.
+![Main](https://github.com/Henjerk/Trendz/blob/master/main.png)
 
-## Single item view in main.
+# Single item view in main.
 Every single item in the main grid should have a descriptive picture and a descriptive text.
 ![single](https://github.com/Henjerk/Trendz/blob/master/single.png)
 
